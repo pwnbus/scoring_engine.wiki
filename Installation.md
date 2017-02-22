@@ -30,10 +30,16 @@
 `journalctl -f _SYSTEMD_UNIT=scoring_engine-worker.service`
 
 
-# Engine/Web
+# Engine
 ## Ubuntu 16.04
-* Install redis server
-* Install DB Server
+### Install Redis
+`apt-get install redis-server`
+### Install MySQL Server  
+`apt-get install mysql-server`
+
+
+# Web
+## Ubuntu 16.04
 * Modify engine.conf
 * 'py.test tests' should not return any errors
 
