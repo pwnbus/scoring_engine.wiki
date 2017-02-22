@@ -20,3 +20,4 @@ todo improve details
 `systemctl restart nginx`
 
 ### Setup web service
+`cp /home/engine/scoring_engine/src/configs/web.service /etc/systemd/system/scoring_engine-web.service`
