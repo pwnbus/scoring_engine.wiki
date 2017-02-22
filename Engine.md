@@ -4,8 +4,7 @@
 `apt-get install redis-server`
 
 ### Setup Redis to listen on external interface
-`vi /etc/redis/redis.conf`  
-Modify "bind 127.0.0.1" to "bind 0.0.0.0"  
+`sed -i -e 's/bind 127.0.0.1/bind 0.0.0.0/g' /etc/redis/redis.conf`  
 `systemctl restart redis`
 
 ### Setup Engine service (run as root)
