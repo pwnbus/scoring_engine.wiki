@@ -1,4 +1,5 @@
 ### Install dependencies via apt-get
+`apt-get update`  
 `apt-get install -y python3.5 wget git`
 
 ### Create engine user
