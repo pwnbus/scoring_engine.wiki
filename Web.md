@@ -13,7 +13,7 @@
 `GRANT ALL on scoring_engine.* to 'engine'@'%' IDENTIFIED by 'enginepass';`
 
 ### Install Nginx
-`apt-get install nginx`
+`apt-get install -y nginx`
 
 ### Setup SSL in Nginx
 `mkdir /etc/nginx/ssl`  
