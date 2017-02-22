@@ -20,7 +20,7 @@
 `pip install --user -e ~/scoring_engine/src/`
 ### Setup Worker service
 `cp ~/scoring_engine/src/configs/worker.service /etc/systemd/user/scoring_engine-worker.service`  
-### Modify configuration
+### Modify configuration (change REDIS host/port/password fields to main engine host)
 `vi ~/scoring_engine/src/engine.conf`
 
 ### Start worker service (must run as root)
