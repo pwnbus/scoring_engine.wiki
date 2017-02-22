@@ -15,7 +15,8 @@
 
 ### Setup virtualenvironment
 `pip install virtualenv`  
-`su engine`   
+`su engine`  
+`cd ~/`  
 `mkdir /home/engine/scoring_engine`  
 `virtualenv -p /usr/bin/python3.5 /home/engine/scoring_engine/env`
 
