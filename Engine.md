@@ -38,7 +38,7 @@ todo improve details
 ### Modify configuration
 `vi /home/engine/scoring_engine/src/engine.conf`
 
-### Start worker service (must run as root)
+### Start engine service (must run as root)
 `systemctl start scoring_engine-engine`
 ### Monitor engine
 `journalctl -f _SYSTEMD_UNIT=scoring_engine-engine.service`
