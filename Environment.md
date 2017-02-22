@@ -25,4 +25,6 @@
 
 ### Install scoring_engine src python dependencies
 `source /home/engine/scoring_engine/env/bin/activate`  
-`pip install -e /home/engine/scoring_engine/src/`
+`pip install -e /home/engine/scoring_engine/src/`  
+If mysql is the database server  
+`pip install mysqlclient`
