@@ -1,14 +1,32 @@
-* Download Python 3
-* Create virtualenvironment
-* Install pip
-* pip install -e .
+# Worker
+## Ubuntu 16.04
+### Install dependencies via apt-get
+`apt-get install -y python3.5 wget git`
+### Create worker user
+`useradd -m worker`
+### Download and Install pip
+`wget -O ~/get-pip.py https://bootstrap.pypa.io/get-pip.py`  
+`python3.5 ~/get-pip.py`
+### Setup virtualenvironment
+`pip install virtualenv`  
+`su worker`  
+`mkdir ~/scoring_engine`  
+`virtualenv -p /usr/bin/python3.5 ~/scoring_engine/env`
+### Setup src directory
+`git clone https://github.com/pwnbus/scoring_engine ~/scoring_engine/src`  
+`chmod 755 ~/scoring_engine/env/bin/activate`  
+### Install scoring_engine src python dependencies
+`source ~/scoring_engine/env/bin/activate`  
+`pip install --user -e ~/scoring_engine/src/`
+
+# Engine/Web
+## Ubuntu 16.04
 * Install redis server
 * Install DB Server
 * Modify engine.conf
 * 'py.test tests' should not return any errors
 
-
-## Using Docker
-### Start docker server (depending on your local machine)
-### Build Docker Image
-docker build -t scoring_engine-worker .
+# Using Docker
+## Start docker server (depending on your local machine)
+## Build Docker Image
+`docker build -t scoring_engine-worker .`
