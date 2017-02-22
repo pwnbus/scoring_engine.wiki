@@ -18,7 +18,7 @@
 `chmod 755 ~/scoring_engine/env/bin/activate`  
 ### Install scoring_engine src python dependencies
 `source ~/scoring_engine/env/bin/activate`  
-`pip install --user -e ~/scoring_engine/src/`
+`pip install -e ~/scoring_engine/src/`
 ### Setup Worker service
 `cp ~/scoring_engine/src/configs/worker.service /etc/systemd/user/scoring_engine-worker.service`  
 ### Modify configuration (change REDIS host/port/password fields to main engine host)
