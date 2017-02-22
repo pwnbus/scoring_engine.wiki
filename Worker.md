@@ -2,7 +2,7 @@
 [Not have a scoring_engine python environment setup?](https://github.com/pwnbus/scoring_engine/wiki/Environment)
 
 ### Modify hostname
-`hostname worker-<id>`
+`hostname <INSERT CUSTOM HOSTNAME HERE>`
 
 ### Setup Worker service (run as root)
 `cp /home/worker/scoring_engine/src/configs/worker.service /etc/systemd/system/scoring_engine-worker.service`  
