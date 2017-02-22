@@ -18,3 +18,5 @@ todo improve details
 `ln -s /etc/nginx/sites-available/scoring_engine.conf /etc/nginx/sites-enabled/`  
 `rm /etc/nginx/sites-enabled/default`  
 `systemctl restart nginx`
+
+### Setup web service
