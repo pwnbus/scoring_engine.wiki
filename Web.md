@@ -6,8 +6,6 @@
 `sed -i -e 's/127.0.0.1/0.0.0.0/g' /etc/mysql/mysql.conf.d/mysqld.cnf`  
 `systemctl restart mysql`
 
-pip install mysqlclient
-
 ### Setup MySQL
 `mysql -u root -p<insert password set during installation>`  
 `CREATE DATABASE scoring_engine;`  
