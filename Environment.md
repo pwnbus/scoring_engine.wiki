@@ -29,7 +29,7 @@
 
 ## If mysql is the database server
 Run as root  
-`apt-get install python3.5-dev build-essential`  
+`apt-get install -y python3.5-dev build-essential`  
 `su engine`  
 `source /home/engine/scoring_engine/env/bin/activate`  
 `pip install mysqlclient`
