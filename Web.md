@@ -16,4 +16,5 @@ todo improve details
 ### Copy nginx config
 `cp /home/engine/scoring_engine/src/configs/nginx.conf /etc/nginx/sites-available/scoring_engine.conf`  
 `ln -s /etc/nginx/sites-available/scoring_engine.conf /etc/nginx/sites-enabled/`  
+`rm /etc/nginx/sites-enabled/default`  
 `systemctl restart nginx`
