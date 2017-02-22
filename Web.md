@@ -11,6 +11,7 @@ pip install mysqlclient
 ### Setup MySQL
 `mysql -u root -p<insert password set during installation>`  
 `CREATE DATABASE scoring_engine;`  
+`CREATE USER 'engineuser'@'%' IDENTIFIED BY 'enginepass';`  
 `GRANT ALL on scoring_engine.* to 'engine'@'%' IDENTIFIED by 'enginepass';`
 
 ### Install Nginx
