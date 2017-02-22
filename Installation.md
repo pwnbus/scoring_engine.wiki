@@ -18,7 +18,16 @@
 ### Install scoring_engine src python dependencies
 `source ~/scoring_engine/env/bin/activate`  
 `pip install --user -e ~/scoring_engine/src/`
+### Setup Worker service
+`cp ~/scoring_engine/src/configs/worker.service /etc/systemd/user/scoring_engine-worker.service`  
+### Modify configuration
+`vi ~/scoring_engine/src/engine.conf`
 
+### Start worker service (must run as root)
+`systemd start scoring_engine-worker`
+
+### Monitor worker
+`tail -f /var/log/syslog`
 # Engine/Web
 ## Ubuntu 16.04
 * Install redis server
