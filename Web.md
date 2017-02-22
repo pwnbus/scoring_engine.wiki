@@ -4,3 +4,7 @@
 ### Install MySQL Server  
 `apt-get install mysql-server`  
 todo improve details
+
+### Install Nginx
+
+## Setup SSL in Nginx
