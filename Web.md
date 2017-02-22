@@ -2,7 +2,7 @@
 [Not have a scoring_engine python environment setup?](https://github.com/pwnbus/scoring_engine/wiki/Environment)
 
 ### Install MySQL Server  
-`apt-get install mysql-server`  
+`apt-get install -y mysql-server`  
 todo improve details
 
 ### Install Nginx
