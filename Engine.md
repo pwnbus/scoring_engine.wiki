@@ -11,7 +11,6 @@ Modify "bind 127.0.0.1" to "bind 0.0.0.0"
 todo improve details
 
 
-## Ubuntu 16.04
 ### Install dependencies via apt-get
 `apt-get install -y python3.5 wget git`
 ### Create worker user
