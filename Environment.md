@@ -28,7 +28,7 @@
 `pip install -e /home/engine/scoring_engine/src/`  
 
 ## If mysql is the database server
-Run as root:
+Run as root  
 `apt-get install python3.5-dev build-essential`  
 `su engine`  
 `source /home/engine/scoring_engine/env/bin/activate`  
