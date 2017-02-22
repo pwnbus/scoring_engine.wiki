@@ -3,7 +3,8 @@
 
 ### Install MySQL Server  
 `apt-get install -y mysql-server`  
-todo improve details
+`sed -i -e 's/127.0.0.1/0.0.0.0/g' /etc/mysql/mysql.conf.d/mysqld.cnf`  
+`systemctl restart mysql`
 
 ### Install Nginx
 `apt-get install nginx`
