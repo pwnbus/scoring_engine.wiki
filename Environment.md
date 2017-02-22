@@ -23,3 +23,6 @@
 ### Install scoring_engine src python dependencies
 `source /home/engine/scoring_engine/env/bin/activate`  
 `pip install -e /home/engine/scoring_engine/src/`
+
+### Create log file locations (run as root)
+`mkdir /var/log/scoring_engine`
