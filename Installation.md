@@ -25,9 +25,10 @@
 
 ### Start worker service (must run as root)
 `systemd start scoring_engine-worker`
-
 ### Monitor worker
-`tail -f /var/log/syslog`
+`journalctl _SYSTEMD_UNIT=scoring_engine-worker.service`
+
+
 # Engine/Web
 ## Ubuntu 16.04
 * Install redis server
