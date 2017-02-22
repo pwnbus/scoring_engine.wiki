@@ -1,6 +1,8 @@
 ## Ubuntu 16.04
 ### Install dependencies via apt-get
 `apt-get install -y python3.5 wget git`
+### Modify hostname
+`hostname worker-<id>`
 ### Create worker user
 `useradd -m worker`
 ### Download and Install pip
