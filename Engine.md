@@ -15,7 +15,7 @@ todo improve details
 `apt-get install -y python3.5 wget git`
 ### Modify hostname
 `hostname engine`
-### Create worker user
+### Create engine user
 `useradd -m engine`
 ### Download and Install pip
 `wget -O /root/get-pip.py https://bootstrap.pypa.io/get-pip.py`  
@@ -33,7 +33,7 @@ todo improve details
 ### Install scoring_engine src python dependencies
 `source /home/engine/scoring_engine/env/bin/activate`  
 `pip install -e /home/engine/scoring_engine/src/`
-### Setup Worker service (run as root)
+### Setup Engine service (run as root)
 `cp /home/engine/scoring_engine/src/configs/engine.service /etc/systemd/system/scoring_engine-engine.service`  
 ### Modify configuration
 `vi /home/engine/scoring_engine/src/engine.conf`
