@@ -18,8 +18,7 @@
 `virtualenv -p /usr/bin/python3.5 /home/engine/scoring_engine/env`
 
 ### Setup src directory
-`git clone https://github.com/pwnbus/scoring_engine /home/engine/scoring_engine/src`  
-`chmod 755 /home/engine/scoring_engine/env/bin/activate`  
+`git clone https://github.com/pwnbus/scoring_engine /home/engine/scoring_engine/src` 
 
 ### Install scoring_engine src python dependencies
 `source /home/engine/scoring_engine/env/bin/activate`  
