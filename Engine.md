@@ -7,4 +7,5 @@ Modify "bind 127.0.0.1" to "bind 0.0.0.0"
 `systemctl restart redis`
 
 ### Install MySQL Server  
-`apt-get install mysql-server`
+`apt-get install mysql-server`  
+todo improve details
