@@ -25,7 +25,7 @@
 `vi ~/scoring_engine/src/engine.conf`
 
 ### Start worker service (must run as root)
-`systemd start scoring_engine-worker`
+`systemctl start scoring_engine-worker`
 ### Monitor worker
 `journalctl -f _SYSTEMD_UNIT=scoring_engine-worker.service`
 
