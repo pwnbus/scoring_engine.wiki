@@ -10,13 +10,12 @@
 `python3.5 /root/get-pip.py`  
 `rm /root/get-pip.py`
 
-### Create log file locations (run as root)
+### Create log file locations
 `mkdir /var/log/scoring_engine`
 
 ### Setup virtualenvironment
 `pip install virtualenv`  
-`su engine`  
-`cd ~/`   
+`su engine`   
 `mkdir /home/engine/scoring_engine`  
 `virtualenv -p /usr/bin/python3.5 /home/engine/scoring_engine/env`
 
