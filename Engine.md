@@ -5,7 +5,8 @@
 
 ### Setup Redis to listen on external interface
 `sed -i -e 's/bind 127.0.0.1/bind 0.0.0.0/g' /etc/redis/redis.conf`  
-`systemctl restart redis`
+`systemctl restart redis`  
+`systemctl enable redis`
 
 ### Setup Engine service (run as root)
 `cp /home/engine/scoring_engine/src/configs/engine.service /etc/systemd/system/scoring_engine-engine.service`  
