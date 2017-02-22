@@ -19,8 +19,8 @@
 ### Install scoring_engine src python dependencies
 `source ~/scoring_engine/env/bin/activate`  
 `pip install -e ~/scoring_engine/src/`
-### Setup Worker service
-`cp ~/scoring_engine/src/configs/worker.service /etc/systemd/user/scoring_engine-worker.service`  
+### Setup Worker service (run as root)
+`cp /home/worker/scoring_engine/src/configs/worker.service /etc/systemd/user/scoring_engine-worker.service`  
 ### Modify configuration (change REDIS host/port/password fields to main engine host)
 `vi ~/scoring_engine/src/engine.conf`
 
