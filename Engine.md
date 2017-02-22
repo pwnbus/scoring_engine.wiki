@@ -13,6 +13,8 @@ todo improve details
 
 ### Install dependencies via apt-get
 `apt-get install -y python3.5 wget git`
+### Modify hostname
+`hostname engine`
 ### Create worker user
 `useradd -m engine`
 ### Download and Install pip
