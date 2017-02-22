@@ -1,7 +1,7 @@
 ## Ubuntu 16.04
 [Not have a scoring_engine python environment setup?](https://github.com/pwnbus/scoring_engine/wiki/Environment)
 ### Install Redis
-`apt-get install redis-server`
+`apt-get install -y redis-server`
 
 ### Setup Redis to listen on external interface
 `sed -i -e 's/bind 127.0.0.1/bind 0.0.0.0/g' /etc/redis/redis.conf`  
