@@ -21,7 +21,7 @@
 ### Setup Worker service (run as root)
 `cp /home/worker/scoring_engine/src/configs/worker.service /etc/systemd/system/scoring_engine-worker.service`  
 ### Modify configuration
-Change REDIS host/port/password fields to main engine host
+Change REDIS host/port/password fields to main engine host  
 `vi ~/scoring_engine/src/engine.conf`
 
 ### Start worker service (must run as root)
