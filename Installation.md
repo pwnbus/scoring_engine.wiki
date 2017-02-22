@@ -9,7 +9,7 @@
 `python3.5 ~/get-pip.py`
 ### Setup virtualenvironment
 `pip install virtualenv`  
-`su worker` 
+`su worker`  
 `cd ~/`   
 `mkdir ~/scoring_engine`  
 `virtualenv -p /usr/bin/python3.5 ~/scoring_engine/env`
