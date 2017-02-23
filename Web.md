@@ -10,7 +10,7 @@
 `mysql -u root -p<insert password set during installation>`  
 `CREATE DATABASE scoring_engine;`  
 `CREATE USER 'engineuser'@'%' IDENTIFIED BY 'enginepass';`  
-`GRANT ALL on scoring_engine.* to 'engine'@'%' IDENTIFIED by 'enginepass';`
+`GRANT ALL on scoring_engine.* to 'engineuser'@'%' IDENTIFIED by 'enginepass';`
 
 ### Install Nginx
 `apt-get install -y nginx`
