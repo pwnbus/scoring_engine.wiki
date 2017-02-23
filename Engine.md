@@ -11,9 +11,17 @@
 `cp /home/engine/scoring_engine/src/configs/engine.service /etc/systemd/system/scoring_engine-engine.service`  
 
 ### Modify configuration
+`su engine`  
 `vi /home/engine/scoring_engine/src/engine.conf`
+
+### Setup scoring engine teams and services
+`su engine`  
+`vi /home/engine/scoring_engine/src/bin/populate_sample_db`  
+`source /home/engine/scoring_engine/env/bin/activate`  
+`/home/engine/scoring_engine/src/bin/populate_sample_db`
 
 ### Start engine service (must run as root)
 `systemctl start scoring_engine-engine`
+
 ### Monitor engine
 `journalctl -f _SYSTEMD_UNIT=scoring_engine-engine.service`
