@@ -16,9 +16,9 @@
 
 ### Setup scoring engine teams and services
 `su engine`  
-`vi /home/engine/scoring_engine/src/bin/populate_sample_db`  
+`vi /home/engine/scoring_engine/src/bin/populate_db`  
 `source /home/engine/scoring_engine/env/bin/activate`  
-`/home/engine/scoring_engine/src/bin/populate_sample_db`
+`/home/engine/scoring_engine/src/bin/populate_db`
 
 ### Start engine service (must run as root)
 `systemctl start scoring_engine-engine`
