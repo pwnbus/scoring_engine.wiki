@@ -37,4 +37,6 @@
 `systemctl start scoring_engine-web`
 
 ### Monitoring
-`journalctl -f _SYSTEMD_UNIT=scoring_engine-web.service`
+`journalctl -f _SYSTEMD_UNIT=scoring_engine-web.service`  
+`tail -f /var/log/scoring_engine/web.access.log`  
+`tail -f /var/log/scoring_engine/web.error.log`
