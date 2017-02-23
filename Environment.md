@@ -1,6 +1,6 @@
 ### Install dependencies via apt-get
 `apt-get update`  
-`apt-get install -y python3.5 wget git`
+`apt-get install -y python3.5 wget git python3.5-dev build-essential`
 
 ### Create engine user
 `useradd -m engine`
@@ -29,7 +29,7 @@
 
 ## If mysql is the database server
 Run as root  
-`apt-get install -y python3.5-dev build-essential libmysqlclient-dev`  
+`apt-get install -y libmysqlclient-dev`  
 `su engine`  
 `source /home/engine/scoring_engine/env/bin/activate`  
 `pip install mysqlclient`
