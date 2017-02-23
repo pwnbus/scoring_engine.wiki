@@ -28,3 +28,13 @@
 
 ### Setup web service
 `cp /home/engine/scoring_engine/src/configs/web.service /etc/systemd/system/scoring_engine-web.service`
+
+### Modify configuration
+`vi /home/engine/scoring_engine/src/engine.conf`
+
+### Start web
+`systemctl enable scoring_engine-web`  
+`systemctl start scoring_engine-web`
+
+### Monitoring
+`journalctl -f _SYSTEMD_UNIT=scoring_engine-web.service`
