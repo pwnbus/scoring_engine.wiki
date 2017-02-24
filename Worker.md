@@ -15,7 +15,8 @@ Change REDIS host/port/password fields to main engine host
 `systemctl start scoring_engine-worker`
 
 ### Monitor worker
-`journalctl -f _SYSTEMD_UNIT=scoring_engine-worker.service`
+`journalctl -f _SYSTEMD_UNIT=scoring_engine-worker.service`  
+`tail -f /var/log/scoring_engine/worker.log`
 
 ### Install dependencies for DNS check
 `apt-get install -y dnsutils`
