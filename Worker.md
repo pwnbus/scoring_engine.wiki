@@ -21,3 +21,6 @@ Change REDIS host/port/password fields to main engine host
 
 ### Install dependencies for DNS check
 `apt-get install -y dnsutils`
+
+### Install dependencies for HTTP/HTTPS/FTPUpload/FTPDownload check
+`apt-get install -y curl`
