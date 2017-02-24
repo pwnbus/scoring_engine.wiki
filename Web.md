@@ -38,5 +38,6 @@
 
 ### Monitoring
 `journalctl -f _SYSTEMD_UNIT=scoring_engine-web.service`  
-`tail -f /var/log/scoring_engine/web.access.log`  
-`tail -f /var/log/scoring_engine/web.error.log`
+`tail -f /var/log/scoring_engine/web.log`  
+`tail -f /var/log/scoring_engine/web-nginx.access.log`  
+`tail -f /var/log/scoring_engine/web-nginx.error.log`
