@@ -12,6 +12,7 @@ Change REDIS host/port/password fields to main engine host
 `vi /home/engine/scoring_engine/src/engine.conf`
 
 ### Start worker service (must run as root)
+`systemctl enable scoring_engine-worker`  
 `systemctl start scoring_engine-worker`
 
 ### Monitor worker
