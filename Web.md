@@ -32,6 +32,9 @@
 ### Modify configuration
 `vi /home/engine/scoring_engine/src/engine.conf`
 
+### Enable production mode in configuration
+`sed -i -e 's/DEBUG = False/DEBUG = True/g' /home/engine/scoring_engine/src/scoring_engine/web/settings.cfg`
+
 ### Start web
 `systemctl enable scoring_engine-web`  
 `systemctl start scoring_engine-web`
