@@ -25,7 +25,8 @@
 `pip install -e /home/engine/scoring_engine/src/`  
 
 ### Create log file locations (run as root)
-`mkdir /var/log/scoring_engine`
+`mkdir /var/log/scoring_engine`  
+`chown -R syslog:adm /var/log/scoring_engine'
 
 ### Copy rsyslog configuration
 `cp /home/engine/scoring_engine/src/configs/rsyslog.conf /etc/rsyslog.d/10-scoring_engine.conf`
