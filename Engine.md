@@ -24,4 +24,5 @@
 `systemctl start scoring_engine-engine`
 
 ### Monitor engine
-`journalctl -f _SYSTEMD_UNIT=scoring_engine-engine.service`
+`journalctl -f _SYSTEMD_UNIT=scoring_engine-engine.service`  
+`tail -f /var/log/scoring_engine/engine.log`
