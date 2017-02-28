@@ -6,6 +6,12 @@
 `sed -i -e 's/127.0.0.1/0.0.0.0/g' /etc/mysql/mysql.conf.d/mysqld.cnf`  
 `systemctl restart mysql`
 
+### Install Postgresql Server
+`apt-get install -y postgresql postgresql-contrib`  
+`/etc/postgresql/9.5/main/postgresql.conf`  
+`/etc/postgresql/9.5/main/pg_hba.conf`  
+`apt-get install -y postgresql-server-dev-9.5`  
+
 ### Setup MySQL
 `mysql -u root -p<insert password set during installation>`  
 `CREATE DATABASE scoring_engine;`  
