@@ -42,7 +42,7 @@ Run as root
 `pip install mysqlclient`
 
 ## If postgresql is the database server
-Run as root
+Run as root  
 `apt-get install -y postgresql-server-dev-9.5`  
 `su engine`  
 `source /home/engine/scoring_engine/env/bin/activate`  
