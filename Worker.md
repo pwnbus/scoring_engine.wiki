@@ -24,3 +24,6 @@ Change REDIS host/port/password fields to main engine host
 
 ### Install dependencies for HTTP/HTTPS/FTPUpload/FTPDownload check
 `apt-get install -y curl`
+
+### Install dependencies for most of the checks
+`apt-get install -y medusa`
