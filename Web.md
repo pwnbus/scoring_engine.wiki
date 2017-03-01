@@ -8,7 +8,9 @@
 
 ### Install Postgresql Server
 `apt-get install -y postgresql postgresql-contrib`  
+listen_addresses = '*'  
 `/etc/postgresql/9.5/main/postgresql.conf`  
+host  all  all 0.0.0.0/0 md5  
 `/etc/postgresql/9.5/main/pg_hba.conf`  
 `apt-get install -y postgresql-server-dev-9.5`  
 
