@@ -24,6 +24,10 @@
 `source /home/engine/scoring_engine/env/bin/activate`  
 `pip install -e /home/engine/scoring_engine/src/`  
 
+### Copy/Modify configuration
+`cp /home/engine/scoring_engine/src/engine.conf.inc /home/engine/scoring_engine/src/engine.conf`  
+`vi /home/engine/scoring_engine/src/engine.conf`
+
 ### Create log file locations (run as root)
 `mkdir /var/log/scoring_engine`  
 `chown -R syslog:adm /var/log/scoring_engine`
