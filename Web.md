@@ -17,7 +17,8 @@ host  all  all 0.0.0.0/0 md5
 `psql`  
 `CREATE USER engineuser WITH PASSWORD 'enginepass';`  
 `CREATE DATABASE scoring_engine;`  
-`GRANT ALL PRIVILEGES ON DATABASE scoring_engine to engineuser;`
+`GRANT ALL PRIVILEGES ON DATABASE scoring_engine to engineuser;`  
+`\d`
 
 ### Setup MySQL
 `mysql -u root -p<insert password set during installation>`  
