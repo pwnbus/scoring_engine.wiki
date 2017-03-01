@@ -7,12 +7,17 @@
 `systemctl restart mysql`
 
 ### Install Postgresql Server
-`apt-get install -y postgresql postgresql-contrib`  
+`apt-get install -y postgresql postgresql-contrib postgresql-server-dev-9.5`  
 listen_addresses = '*'  
 `/etc/postgresql/9.5/main/postgresql.conf`  
 host  all  all 0.0.0.0/0 md5  
 `/etc/postgresql/9.5/main/pg_hba.conf`  
-`apt-get install -y postgresql-server-dev-9.5`  
+`systemctl restart postgresql`  
+`su - postgres`  
+`psql`  
+`CREATE USER engineuser WITH PASSWORD 'enginepass';`  
+`CREATE DATABASE scoring_engine;`  
+`GRANT ALL PRIVILEGES ON DATABASE scoring_engine to engineuser;`
 
 ### Setup MySQL
 `mysql -u root -p<insert password set during installation>`  
