@@ -29,6 +29,4 @@ Change REDIS host/port/password fields to main engine host
 `apt-get install -y medusa`
 
 ### Install dependencies for SSH check
-`apt-get install -y expect`  
-`cp /home/engine/scoring_engine/src/bin/ssh_login /usr/bin/ssh_login`  
-`chmod a+x /usr/bin/ssh_login`
+`apt-get install -y sshpass`
